@@ -77,6 +77,9 @@ class ContactForm {
                 $sanitized_data = filter_var_array( $data, $filters );
 
                 // Perform action with form data e.g. send an e-mail
+
+                // Redirect user with success parameter to prevent double submitting form
+                wp_safe_redirect( $this->get_redirect_url() );
             }
         }
     }
@@ -90,7 +93,9 @@ class ContactForm {
      */
     public function render() {
 
-        if( $this->form->isSubmitted() && $this->form->isValid() ) {
+        $success =  filter_input( INPUT_GET, 'success', FILTER_SANITIZE_NUMBER_INT );
+
+        if( '1' === $success ) {
             return sprintf('<h2>%s</h2>', __('Thank you for submitting the form. We will contact you shortly.') );
         }
 
@@ -113,6 +118,27 @@ class ContactForm {
         add_action( 'wp', array( $this, 'controller' ) );
 
         add_shortcode( 'contact', array( $this, 'render' ) );
+    }
+
+    /**
+     * Build url for form redirect
+     *
+     * @return string
+     */
+    private function get_redirect_url() {
+
+        $url = get_permalink();
+
+        $query = parse_url($url, PHP_URL_QUERY);
+
+        // Returns a string if the URL has parameters or NULL if not
+        if ($query) {
+            $url .= '&success=1';
+        } else {
+            $url .= '?success=1';
+        }
+
+        return $url;
     }
 }
 
