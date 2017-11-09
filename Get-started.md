@@ -54,8 +54,8 @@ class ContactForm {
             $this->form->add( 'messsage', TextareaType::class );
             $this->form->add( 'submit', SubmitType::class );
 
-            // Initialize request object
-            $request = Request::createFromGlobals();
+            // Get request object
+            $request = mf_get_request();
 
             // Check if request is POST request
             if( $request->getMethod() === Request::METHOD_POST ) {

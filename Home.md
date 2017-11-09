@@ -8,6 +8,6 @@ If documentation is missing something you can always refer to Symfony [form comp
 * [Examples](https://github.com/motivast/motiforms/wiki/Examples)
 * [Building](https://github.com/motivast/motiforms/wiki/Building)
 * [Rendering](https://github.com/motivast/motiforms/wiki/Rendering)
-* Submitting
+* [Submitting](https://github.com/motivast/motiforms/wiki/Submitting)
 * Validation
 * Sanitization
