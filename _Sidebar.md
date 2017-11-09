@@ -5,5 +5,5 @@
 * [Building](https://github.com/motivast/motiforms/wiki/Building)
 * [Rendering](https://github.com/motivast/motiforms/wiki/Rendering)
 * [Submitting](https://github.com/motivast/motiforms/wiki/Submitting)
-* Validation
+* [Validation](https://github.com/motivast/motiforms/wiki/Validation)
 * Sanitization

@@ -9,5 +9,5 @@ If documentation is missing something you can always refer to Symfony [form comp
 * [Building](https://github.com/motivast/motiforms/wiki/Building)
 * [Rendering](https://github.com/motivast/motiforms/wiki/Rendering)
 * [Submitting](https://github.com/motivast/motiforms/wiki/Submitting)
-* Validation
+* [Validation](https://github.com/motivast/motiforms/wiki/Validation)
 * Sanitization
