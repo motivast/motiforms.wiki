@@ -69,7 +69,7 @@ If you want to change message of the constraint just add `message` to constructo
 $not_blank = new Assert\NotBlank( array( 'message' => __( 'This field is required and can not be empty.' ) ) );
 ```
 
-Some constraint can have more then one validation message and have palceholders. Good example is Length constraint.
+Some constraint can have more then one validation message and use palceholders. Good example is Length constraint.
 
 ```php
 $length = new Assert\Length( array(
