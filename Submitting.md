@@ -28,4 +28,6 @@ if( $form->isSubmitted() ) {
 
 Do not execute `handleRequest` before `createView`. Otherwise built in Symfony framework events will not be properly applied to the view.
 
+Best place to submit form are some early WordPress hooks like `wp`. Try to handle form submissions as early as possible to have a chance to redirect the user. When part of the template will be displayed and you will try redirect user you will get an error message about headers already outputed.
+
 Read Symfony [handling form submissions](https://symfony.com/doc/current/forms.html#handling-form-submissions) documentation to learn more.
