@@ -33,6 +33,7 @@ use Symfony\Component\Form\FormBuilderInterface;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\EmailType;
 use Symfony\Component\Form\Extension\Core\Type\TextareaType;
+use Symfony\Component\Form\Extension\Core\Type\SubmitType;
 
 /**
  * Class provided for contact form
@@ -50,7 +51,8 @@ class ContactForm extends AbstractType {
         $builder
             ->add('full_name', TextType::class )
             ->add('email', EmailType::class )
-            ->add('message', TextareaType::class );
+            ->add('message', TextareaType::class )
+            ->add('submit', SubmitType::class );
     }
 }
 
@@ -78,6 +80,7 @@ Example above can be recreacted in the following way:
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\Extension\Core\Type\EmailType;
 use Symfony\Component\Form\Extension\Core\Type\TextareaType;
+use Symfony\Component\Form\Extension\Core\Type\SubmitType;
 
 $factory = mf_get_factory();
 $form = $factory->create();
@@ -85,7 +88,8 @@ $form = $factory->create();
 $form
     ->add('full_name', TextType::class )
     ->add('email', EmailType::class )
-    ->add('message', TextareaType::class );
+    ->add('message', TextareaType::class )
+    ->add('submit', SubmitType::class );
 
 ```
 
