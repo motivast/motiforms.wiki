@@ -53,7 +53,7 @@ if( $form->isSubmitted() && $form->isValid() ) {
     // Get form data
     $data = $form->getData();
 
-    // Perform action with form data
+    // Perform action with form data e.g. send an e-mail
 }
 ```
 

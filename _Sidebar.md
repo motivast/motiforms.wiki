@@ -6,4 +6,4 @@
 * [Rendering](https://github.com/motivast/motiforms/wiki/Rendering)
 * [Submitting](https://github.com/motivast/motiforms/wiki/Submitting)
 * [Validation](https://github.com/motivast/motiforms/wiki/Validation)
-* Sanitization
+* [Sanitization](https://github.com/motivast/motiforms/wiki/Sanitization)
