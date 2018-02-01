@@ -7,3 +7,7 @@
 * [Submitting](https://github.com/motivast/motiforms/wiki/Submitting)
 * [Validation](https://github.com/motivast/motiforms/wiki/Validation)
 * [Sanitization](https://github.com/motivast/motiforms/wiki/Sanitization)
+### API
+* [Functions](https://github.com/motivast/motiforms/wiki/Functions)
+* [Actions](https://github.com/motivast/motiforms/wiki/Actions)
+* [Filters](https://github.com/motivast/motiforms/wiki/Filters)
